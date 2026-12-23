@@ -1,0 +1,8 @@
+dist/
+*.pdb
+*.log
+.env
+.credentials.json
+.claude/
+.claude.json
+.remote-setup.txt
