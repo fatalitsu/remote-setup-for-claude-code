@@ -14,7 +14,7 @@ Start Claude Code sessions on your Windows or Linux computer from your phone. Th
 
 ## Set it up on Windows
 
-1. Download `RemoteSetup.exe` from the Releases page, or [build it yourself](#build-it-yourself).
+1. Download `RemoteSetup.exe` from the [latest release](../../releases/latest), or [build it yourself](#build-it-yourself).
 2. Run it. Windows may show a SmartScreen warning, because the file is not signed. To check the download, compare its SHA-256 with the `.sha256` file in the release:
    ```powershell
    Get-FileHash .\RemoteSetup.exe
@@ -23,7 +23,7 @@ Start Claude Code sessions on your Windows or Linux computer from your phone. Th
 
 ## Set it up on Linux
 
-1. Download `remote-setup.sh` and `remote-setup.sh.sha256` from the Releases page.
+1. Download `remote-setup.sh` and `remote-setup.sh.sha256` from the [latest release](../../releases/latest).
 2. Check the download and run it as your normal user, not as root:
    ```bash
    sha256sum -c remote-setup.sh.sha256
